@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>我的手帳</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#c5d0d6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="我的手帳">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-flower-180.png">
+<link rel="icon" type="image/png" href="icon-flower-tab.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="look-pixel.css" id="lk-pixel">
+<link rel="stylesheet" href="look-sketch.css" id="lk-sketch" media="not all">
+</head>
+<body>
+<header id="top">
+  <b class="logo">我的手帳</b>
+  <span id="sync" role="status"></span>
+  <div class="lkb" role="group" aria-label="畫面風格"><button data-act="look" data-k="pixel">像素</button><button data-act="look" data-k="sketch">手繪</button></div>
+  <button id="gear" class="ic" data-act="settings" aria-label="外觀與備份"></button>
+</header>
+<div id="wrap">
+<nav id="tabs" aria-label="選單"><button data-go="cards" data-k="">全部筆記</button><button data-go="cards" data-k="m">會議</button><button data-go="cards" data-k="d">日常</button><hr><button data-go="cal">行事曆</button><button data-go="todo">待辦</button><button data-go="money">記帳</button><button data-go="ot">加班</button><button data-go="habit">打卡</button><button data-go="book">翻書</button></nav>
+<main id="main"></main>
+</div>
+<section id="pet" aria-label="兔兔" hidden></section>
+<div id="rec" role="status" hidden></div>
+<div id="dlg" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>這個手帳需要開啟 JavaScript 才能使用。</noscript>
+<script src="purify.min.js"></script>
+<script src="detect.js"></script>
+<script src="art.js"></script>
+<script src="ink.js"></script>
+<script src="store.js"></script>
+<script src="pets.js"></script>
+<script src="pet.js"></script>
+<script src="rec.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

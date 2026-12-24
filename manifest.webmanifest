@@ -1,0 +1,24 @@
+{
+ "name": "我的手帳",
+ "short_name": "我的手帳",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6f4ee",
+ "theme_color": "#c5d0d6",
+ "lang": "zh-Hant",
+ "icons": [
+  {
+   "src": "icon-flower-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-flower-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
